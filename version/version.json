@@ -155,12 +155,12 @@
         "message": "New update available"
     },
     "cr_interact": {
-        "latest_version": "v1.5",
+        "latest_version": "v1.6",
         "download_url": "https://portal.cfx.re/assets/granted-assets",
         "message": "New update available"
     },
     "fwb_interact": {
-        "latest_version": "v1.5",
+        "latest_version": "v1.6",
         "download_url": "https://portal.cfx.re/assets/granted-assets",
         "message": "New update available"
     },
