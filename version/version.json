@@ -218,5 +218,10 @@
         "latest_version": "v1.10",
         "download_url": "https://portal.cfx.re/assets/granted-assets",
         "message": "New update available"
+    },
+    "fwb_fraud_v2": {
+        "latest_version": "v2.6",
+        "download_url": "https://portal.cfx.re/assets/granted-assets",
+        "message": "New update available"
     }
 }
